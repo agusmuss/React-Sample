@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: oklch(97% 0.001 106.424);
+  --foreground: oklch(14.7% 0.004 49.25);
 }
 
 @theme inline {
@@ -14,13 +14,14 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --foreground: oklch(14.7% 0.004 49.25);
+    --background: oklch(97% 0.001 106.424);
   }
 }
 
 body {
-  background: var(--background);
+  background: linear-gradient(180deg, var(--background), #f8f6f1);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-geist-sans);
+  min-height: 100dvh;
 }
